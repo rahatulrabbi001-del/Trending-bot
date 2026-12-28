@@ -1,0 +1,7 @@
+python-telegram-bot==21.6
+requests
+pandas
+yfinance
+mplfinance
+cryptography
+six
